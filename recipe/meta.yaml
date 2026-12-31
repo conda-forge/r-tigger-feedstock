@@ -3,7 +3,7 @@
 
 package:
   name: r-tigger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3b6421fd78233351dd50b7d338d81931293e808c7a30c0d859f5b2baebc0ac8a
 
 build:
-  number: 5
+  number: 6
   skip: true  # [r_base == "3.5.1"]
   rpaths:
     - lib/R/lib/
